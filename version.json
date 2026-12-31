@@ -1,8 +1,8 @@
 {
   "versionCode": 3,
   "versionName": "1.2",
-  "apkUrl": "https://github.com/abdelhadisat34-ui/adan-update/releases/download/1.2/ADHAN02.apk",
+  "apkUrl": "https://github.com/abdelhadisat34-ui/adan-update/releases/download/1.2/ADHAN1.2.apk",
   "downloaderCode": "000000",
   "forceUpdate": false,
-  "notes": "تحديث جديد لتطبيق الأذان"
+  "notes": "✨ ما الجديد في الإصدار 1.2:\n• تحديث ولايات الجزائر إلى 69 ولاية\n• فصل إعدادات الإقامة عن الأذان وإضافة عدّاد الإقامة\n• إضافة وقت الضحى ومنتصف الليل وقيام الليل\n• إضافة دعاء ما بعد الأذان وتذكير يوم الجمعة\n• تحسين الواجهة والقوس الذهبي وتحديد الموقع GPS"
 }
